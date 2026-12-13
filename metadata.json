@@ -1,0 +1,6 @@
+{
+  "name": "Naval - $1K System Thank You & Bridge Page",
+  "description": "High-converting bridge and thank you page for Emmanuel Naval Nsodukwa's Winter $1K Affiliate Challenge, featuring story introduction and direct access to the secret system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
